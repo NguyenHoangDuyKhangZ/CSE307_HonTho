@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="images/fav.png" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Hồn Thơ Restaurant</title>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="main-menu">
+            <nav class="navbar navbar-expand-lg bg-white fixed-top">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">
+                        <h2>
+                            <span class="orange">Hồn Thơ</span>
+                            <span class="green">Restaurant</span>
+                        </h2>
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Trang Chủ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Giới Thiệu</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Menu</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false"> Đặt bàn </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Ngoài Trời</a></li>
+                                    <li><a class="dropdown-item" href="#">Trong Nhà</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Liên Hệ</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (Slider) -->
+    <section class="hero">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background-image: url('images/carousel-1.jpg');">
+                    <div class="carousel-overlay">
+                        <div class="text-center text-white">
+                            <h2 class="display-4 fw-bold">
+                                <span class="white">Không gian </span>
+                                <span class="orange">sang trọng</span>
+                            </h2>
+                            <p class="lead">Không gian thiết kế đặc biệt sang trọng là nơi lí tưởng để các công ty tiếp
+                                đãi khách hàng, tổ chức party hoặc là nơi hẹn hò của những cặp tình nhân đôi lứa</p>
+                            <div class="mt-4">
+                                <a href="#dat-ban" class="btn btn-primary me-2">Đặt Bàn Ngay</a>
+                                <a href="#menu" class="btn btn-outline-primary">Xem Menu</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item" style="background-image: url('images/carousel-2.jpg');">
+                    <div class="carousel-overlay">
+                        <div class="text-center text-white">
+                            <h2 class="display-4 fw-bold">
+                                <span class="white">Hương vị </span>
+                                <span class="orange">đậm đà</span>
+                            </h2>
+                            <p class="lead">Chất lượng thức ăn là điểm nổi bật của Tư Nhớ Restaurant, thực khách một khi
+                                đã yêu những món ăn ở đây đều không thể không quay trở lại</p>
+                            <div class="mt-4">
+                                <a href="#dat-ban" class="btn btn-primary me-2">Đặt Bàn Ngay</a>
+                                <a href="#menu" class="btn btn-outline-primary">Xem Menu</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+
+    <!-- Main Content -->
+    <main>
+        <!-- Reservation Section -->
+        <section class="reservation" id="reservation-form1">
+            <div class="container-fluid">
+                <div class="reservation-content">
+                    <div class="reservation-text">
+                        <h5 class="section-title">Đặt Bàn</h5>
+                        <h2>Đặt Bàn Trước Cho Họp Mặt, Liên Hoan, Hội Nghị, Gặp Gỡ</h2>
+                        <p>Bạn muốn tìm một nhà hàng sang trọng đẳng cấp thích hợp cho những buổi hẹn hò, nói chuyện
+                            lịch sự. Bạn muốn tìm một quán nhậu để tụ họp bạn bè, cùng chén tạc chén thù, cùng thư giãn
+                            và bỏ lại mọi lo âu mệt nhọc. Hay chỉ đơn giản là một ngày đẹp trời tự dưng bạn muốn đi ăn.
+                            Vậy thì chẳng có lí do gì bạn lại bỏ qua bộ sưu tập "ĐẶT BÀN ONLINE - Đặt bàn trực tuyến
+                            nhanh nhất, Ưu đãi hấp dẫn" này. Đặt bàn là có chỗ chỉ sau 3 phút.</p>
+                        <p>Hiện nay, khách hàng có thể đặt bàn từ xa với nhiều cách thức khác nhau. Nhân viên Phục vụ
+                            cần nắm chắc thông tin liên quan đến việc đặt bàn, hiểu được lưu ý cần thiết khi sắp xếp bàn
+                            theo đúng ý khách, đảm bảo duy trì chất lượng dịch vụ của nhà hàng.</p>
+                    </div>
+                    <div class="reservation-form">
+                        <form id="reservationForm" onsubmit="return validateForm()">
+                            <div class="form-group">
+                                <div class="input-container">
+                                    <input type="text" id="fullName" name="fullName" placeholder="Tên khách hàng"
+                                        required>
+                                    <i class="fas fa-user input-icon"></i>
+                                </div>
+                                <div class="error-message" id="fullNameError">Vui lòng nhập họ tên</div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="input-container">
+                                    <input type="email" id="email" name="email" placeholder="Email" required>
+                                    <i class="fas fa-envelope input-icon"></i>
+                                </div>
+                                <div class="error-message" id="emailError">Vui lòng nhập email hợp lệ</div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="input-container">
+                                    <input type="tel" id="phone" name="phone" placeholder="Số Điện Thoại" required>
+                                    <i class="fas fa-phone input-icon"></i>
+                                </div>
+                                <div class="error-message" id="phoneError">Vui lòng nhập số điện thoại hợp lệ (10-11 số)
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="input-container">
+                                    <input type="date" id="date" name="date" placeholder="Ngày Đến" required>
+                                    <i class="fas fa-calendar input-icon"></i>
+                                </div>
+                                <div class="error-message" id="dateError">Vui lòng chọn ngày</div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="input-container">
+                                    <input type="time" id="time" name="time" placeholder="Thời Gian Đến" required>
+                                    <i class="fas fa-clock input-icon"></i>
+                                </div>
+                                <div class="error-message" id="timeError">Vui lòng chọn thời gian</div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="input-container">
+                                    <select id="guests" name="guests" required>
+                                        <option value="">Số Lượng Khách</option>
+                                        <option value="1">1 người</option>
+                                        <option value="2">2 người</option>
+                                        <option value="3">3 người</option>
+                                        <option value="4">4 người</option>
+                                        <option value="5">5 người</option>
+                                        <option value="6">6 người</option>
+                                        <option value="7">7 người</option>
+                                        <option value="8">8 người</option>
+                                        <option value="9">9 người</option>
+                                        <option value="10">10 người</option>
+                                        <option value="more">Hơn 10 người</option>
+                                    </select>
+                                    <i class="fas fa-users input-icon"></i>
+                                </div>
+                                <div class="error-message" id="guestsError">Vui lòng chọn số lượng khách</div>
+                            </div>
+                            <button type="submit" class="btn_book">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section with Video -->
+        <section class="about">
+            <div class="container-fluid">
+                <div class="about-content">
+                    <div class="video-container">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/ZDweRTlvn70?si=8GrbUZQQfKcU7k4O"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h5 class="section-title">Giới thiệu</h5>
+                        <h2>Tư Nhớ Restaurant</h2>
+                        <p>Tư Nhớ 11 tọa lạc trên con đường Hoàng Văn Thụ sầm uất nên rất dễ tìm. Mỗi khi nhắc đến quán
+                            ốc nổi tiếng tại Bình Dương thì Tư Nhớ là cái tên đầu tiên được xướng lên. Để làm nên thành
+                            công của quán, không thể không nhắc tới cung cách phục vụ đồ ăn rất nhanh nhẹn trong lúc
+                            khách đông, cùng với đồ ăn giá phải chăng, cùng chất lượng món ăn ngon.</p>
+                        <p>Khi đến với Tự Nhớ 11, bạn nên thử một vài món ăn nổi tiếng ở đây như ốc bươu hấp sả, nghêu
+                            hấp thái, sò lông nướng mỡ hành, ốc len xào dừa. Tất cả đều được nêm nếm rất vừa miệng, có
+                            hương vị ngon, hợp khẩu vị nhiều thực khách.</p>
+                        <a href="#dat-ban" class="btn_book1">BOOK A TABLE</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container-fluid">
+                <div class="features-content">
+                    <!-- Left Column -->
+                    <div class="left-content">
+                        <h4 class="section-title">Lí do chọn Tư Nhớ Restaurant</h4>
+                        <h2>Điểm Nổi Bật</h2>
+
+                        <div class="dish-gallery">
+                            <img src="Images/feature-1.1.jpg" alt="Tôm hùmhùm" />
+                            <img src="Images/feature-2.2.jpg" alt="Ốc móng tay" />
+                            <img src="Images/feature-3.3.jpg" alt="Bạch tuộc" />
+                            <img src="Images/feature-4.4.jpg" alt="Lẩu" />
+                        </div>
+
+                        <p class="description">
+                            Nhà hàng hải sản Tư Nhớ là top nhà hàng hải sản tại Bình Dương cung cấp cũng như chế biến
+                            rất nhiều những món ăn ngon và hấp dẫn từ nguồn thực phẩm này.
+                        </p>
+
+                        <a href="#dat-ban" class="btn_book1">Đặt Bàn</a>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="right-content">
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <img class="feature-icon" src="Images/feature-5.1.png">
+                                <h3>Đầu bếp hàng đầu</h3>
+                                <p>Chúng tôi tự hào với đội ngũ đầu bếp hơn 20 năm kinh nghiệm sẽ làm hài lòng những
+                                    thực khách khó tính nhất.</p>
+                            </div>
+
+                            <div class="feature-item">
+                                <img class="feature-icon" src="Images/feature-5.2.png">
+                                <h3>Nguyên liệu tự nhiên</h3>
+                                <p>Chúng tôi không sử dụng hóa chất hay các phụ phẩm gây hại trong quá trình chế biến
+                                    thực phẩm, các nguyên liệu đều đến từ thành phần thiên nhiên.</p>
+                            </div>
+
+                            <div class="feature-item">
+                                <img class="feature-icon" src="Images/feature-5.3.png">
+                                <h3>Sản phẩm chất lượng cao</h3>
+                                <p>Các món ăn được chuẩn bị với công thức đặc biệt giúp đảm bảo không chỉ ngon miệng mà
+                                    còn đầy đủ chất dinh dưỡng và năng lượng.</p>
+                            </div>
+
+                            <div class="feature-item">
+                                <img class="feature-icon" src="Images/feature-5.4.png">
+                                <h3>Nguyên liệu tươi sống</h3>
+                                <p>Tư Nhớ restaurant chỉ nhập hải sản, thịt tươi sống có xuất xứ rõ ràng đảm bảo vệ sinh
+                                    an toàn thực phẩm, không chất bảo quản.</p>
+                            </div>
+
+                            <div class="feature-item">
+                                <img class="feature-icon" src="Images/feature-5.5.png">
+                                <h3>Giao hàng nhanh chóng</h3>
+                                <p>Hỗ trợ dịch vụ giao hàng, nhanh chóng, miễn phí với các khách hàng muốn đặt tiệc tại
+                                    nhà, nơi làm việc.</p>
+                            </div>
+
+                            <div class="feature-item">
+                                <img class="feature-icon" src="Images/feature-5.6.png">
+                                <h3>Rau củ an toàn</h3>
+                                <p>Sử dụng rau củ an toàn không qua các hóa chất bảo vệ thực vật, thuốc trừ sâu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h3 class="section-title">Thực Đơn</h3>
+                    <h2 class="menu-title">Phục Vụ Các Món</h2>
+                </div>
+
+                <!-- Bootstrap Tabs -->
+                <ul class="nav nav-tabs" id="menuTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="haisan-tab" data-bs-toggle="tab" data-bs-target="#haisan"
+                            type="button" role="tab" aria-controls="haisan" aria-selected="true">Hải Sản</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="lau-tab" data-bs-toggle="tab" data-bs-target="#lau" type="button"
+                            role="tab" aria-controls="lau" aria-selected="false">Lẩu</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="thucuong-tab" data-bs-toggle="tab" data-bs-target="#thucuong"
+                            type="button" role="tab" aria-controls="thucuong" aria-selected="false">Thức Uống</button>
+                    </li>
+                </ul>
+
+                <div class="row">
+                    <!-- Menu Items Column *em đã thay bằng tab-->
+                    <div class="col-lg-8">
+                        <div class="tab-content" id="menuTabsContent">
+                            <!-- Hải Sản Tab -->
+                            <div class="tab-pane fade show active" id="haisan" role="tabpanel"
+                                aria-labelledby="haisan-tab">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-1.jpg" alt="Hàu Sữa Nướng Mỡ Hành">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Hàu Sữa Nướng Mỡ Hành</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Hàu sữa là món ngon chế biến từ Hải Sản cuốn hút thực
+                                            khách</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-2.jpg" alt="Cua Rang Me">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Cua Rang Me</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Dòng hải sản cao cấp làm hài lòng cả những thực khách
+                                            kỹ tính nhất</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-3.jpg" alt="Ốc Móng Tay Hấp">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Ốc Móng Tay Hấp</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Món ngon lạ miệng tụ tập thêm vui</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-4.jpg" alt="Tôm Hùm Bỏ Lò">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Tôm Hùm Bỏ Lò</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Hương vị đậm đà cho cả nhà thưởng thức</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-5.jpg" alt="Tôm Sú Chiên Bơ">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Tôm Sú Chiên Bơ</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Món ăn ngon mùi vị đậm đà khó cưỡng</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Lẩu Tab -->
+                            <div class="tab-pane fade" id="lau" role="tabpanel" aria-labelledby="lau-tab">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-2-1.jpg" alt="Lẩu Kim Chi Hải Sản">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Lẩu Kim Chi Hải Sản</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Vị cay đặc trưng của nước dùng cùng vị ngọt của các
+                                            loại hải sản và rau củ</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-2-2.jpg" alt="Lẩu Cá Ba Sa">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Lẩu Cá Ba Sa</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Nước dùng thơm ngon ngọt béo ngất ngây</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-2-3.jpg" alt="Lẩu Thập Cẩm">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Lẩu Thập Cẩm</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Nước dùng ngon ngọt tự nhiên từ xương kết hợp cùng các
+                                            loại hải sản và vị chua cay của sả, ớt, lá chanh</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-2-4.jpg" alt="Lẩu Thái">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Lẩu Thái</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">200.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Món ăn biến thể từ món canh chua Tom yum nổi tiếng của
+                                            Thái Lan</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Thức Uống Tab -->
+                            <div class="tab-pane fade" id="thucuong" role="tabpanel" aria-labelledby="thucuong-tab">
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-3-1.jpg" alt="Bia Tiger">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Bia Tiger</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">20.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Bia Tiger hương vị êm đầm sảng khoái, sản phẩm được ưa
+                                            chuộng nhất tại Việt Nam</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-3-2.jpg" alt="Bia Heineken">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Bia Heineken</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">20.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Heineken, hương vị bia Heineken đồng nhất trên khắp
+                                            thế giới</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-3-3.jpg" alt="Strong Bow">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Strong Bow</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">20.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Strongbow là một trong những thương hiệu cider nổi
+                                            tiếng trên thế giới</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-3-4.jpg" alt="CocaCola">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">CocaCola</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">20.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Nước tăng lực Coca cola giải khát tức thì, nạp nhanh
+                                            năng lượng</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="menu-item-image">
+                                        <img src="Images/menu-3-5.jpg" alt="Aquafina">
+                                    </div>
+                                    <div class="menu-item-info">
+                                        <div class="menu-item-header">
+                                            <h5 class="menu-item-title">Aquafina</h5>
+                                            <div class="menu-item-dots"></div>
+                                            <div class="menu-item-price">20.000 đ</div>
+                                        </div>
+                                        <p class="menu-item-desc">Aquafina là nước uống tinh khiết được xử lý qua hệ
+                                            thống thẩm thấu ngược và Ozon</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Display Image Column (Hidden on mobile) -->
+                    <div class="col-lg-4 d-none d-lg-block">
+                        <div class="menu-display">
+                            <img id="display-image" src="Images/Hải sản.jpg" alt="Fresh Seafood Display"
+                                class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container-fluid">
+            <h3 class="section-title">Liên Hệ</h3>
+            <h2>Liên lạc với chúng tôi thông qua các kênh</h2>
+
+            <div class="media-group">
+                <div class="row">
+                    <div class="col-md-3 col-12">
+                        <div class="media">
+                            <div class="media-symbol">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="media-content">
+                                <h6 class="mt-0">Địa chỉ</h6>
+                                <p>Đường CMT8, TDM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-12">
+                        <div class="media">
+                            <div class="media-symbol">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="media-content">
+                                <h6 class="mt-0">Số Điện thoại</h6>
+                                <p>(+84)123 456 789</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-12">
+                        <div class="media">
+                            <div class="media-symbol">
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="media-content">
+                                <h6 class="mt-0">Email</h6>
+                                <p>restaurant@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-12">
+                        <div class="media">
+                            <div class="media-symbol">
+                                <i class="fa fa-share" aria-hidden="true"></i>
+                            </div>
+
+                            <div class="media-content">
+                                <h6 class="mt-0">Follow tại</h6>
+                                <div class="media-social-network">
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-map">
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.9551916172304!2d106.66214001242949!3d10.966754855605524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174d1cf33b4b70f%3A0xd79115a44f18b7a7!2zUXXDoW4gVMawIE5o4bubIDI!5e0!3m2!1svi!2s!4v1748623174536!5m2!1svi!2s"
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group1">
+                            <input type="text" placeholder="Tên của bạn" required>
+                        </div>
+                        <div class="form-group1">
+                            <input type="email" placeholder="Email của bạn" required>
+                        </div>
+                        <div class="form-group1">
+                            <input type="text" placeholder="Tiêu đề">
+                        </div>
+                        <div class="form-group1">
+                            <textarea placeholder="Nội dung cần hỗ trợ" required></textarea>
+                        </div>
+                        <button type="submit" class="btn_send">Gửi tin nhắn</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Custom Alert -->
+    <div class="alert-overlay" id="alertOverlay"></div>
+    <div class="custom-alert" id="customAlert">
+        <div class="custom-alert-content">
+            <i class="fas fa-check-circle custom-alert-icon"></i>
+            <p class="custom-alert-text">Đã gửi thành công!</p>
+        </div>
+    </div>
+</body>
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Địa Chỉ</h3>
+                <div class="contact-info1">
+                    <p><i class="fas fa-map-marker-alt"></i>Đường CMT8, TDM</p>
+                    <p><i class="fas fa-phone-alt"></i>(+84)123 456 789</p>
+                    <p><i class="fas fa-envelope"></i>restaurant@gmail.com</p>
+                </div>
+                <div class="social-icons1">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Link hỗ trợ</h3>
+                <ul class="footer-support">
+                    <li><a href="#">Điều khoản</a></li>
+                    <li><a href="#">Chứng nhận kinh doanh</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FQAs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Thông báo</h3>
+                <p>Giúp bạn nắm chắc những thông báo cũng như thay đổi về Tư Nhớ Restaurant. Hãy để lại email để
+                    chúng tôi cập nhật thông tin về ưu đãi, đổi mới, sự kiện đến với các bạn một cách nhanh nhất.
+                </p>
+
+                <form class="email-subscription-form">
+                    <div class="input-group border border-warning p-2 rounded">
+                        <input type="email" class="form-control border-0 bg-transparent" placeholder="Email của bạn"
+                            aria-label="Email của bạn" aria-describedby="basic-addon2" required>
+                        <button type="submit" class="btn btn-warning px-3 py-2 text-white">Gửi</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright &copy;<span>Tư Nhớ Restaurant</span>, All Right Reserved. Free Template Designed By
+            <span>HTML Codex</span>
+        </p>
+    </div>
+
+</footer>
+<!-- Bootstrap JS and Popper.js -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // Menu data
+        const menuData = {
+            haisan: [
+                {
+                    title: "Hàu Sữa Nướng Mỡ Hành",
+                    price: "200.000 đ",
+                    desc: "Hàu sữa là món ngon chế biến từ Hải Sản cuốn hút thực khách",
+                    image: "images/menu-1.jpg"
+                },
+                {
+                    title: "Cua Rang Me",
+                    price: "200.000 đ",
+                    desc: "Dòng hải sản cao cấp làm hài lòng cả những thực khách kỹ tính nhất",
+                    image: "images/menu-2.jpg"
+                },
+                {
+                    title: "Ốc Móng Tay Hấp",
+                    price: "200.000 đ",
+                    desc: "Món ngon lạ miệng tụ tập thêm vui",
+                    image: "images/menu-3.jpg"
+                },
+                {
+                    title: "Tôm Hùm Bỏ Lò",
+                    price: "200.000 đ",
+                    desc: "Hương vị đậm đà cho cả nhà thưởng thức",
+                    image: "images/menu-4.jpg"
+                },
+                {
+                    title: "Tôm Sú Chiên Bơ",
+                    price: "200.000 đ",
+                    desc: "Món ăn ngon mùi vị đậm đà khó cưỡng",
+                    image: "images/menu-5.jpg"
+                }
+            ],
+            lau: [
+                {
+                    title: "Lẩu Kim Chi Hải Sản",
+                    price: "200.000 đ",
+                    desc: "Vị cay đặc trưng của nước dùng cùng vị ngọt của các loại hải sản và rau củ",
+                    image: "images/menu-2-1.jpg"
+                },
+                {
+                    title: "Lẩu Cá Ba Sa",
+                    price: "200.000 đ",
+                    desc: "Nước dùng thơm ngon ngọt béo ngất ngây",
+                    image: "images/menu-2-2.jpg"
+                },
+                {
+                    title: "Lẩu Thập Cẩm",
+                    price: "200.000 đ",
+                    desc: "Nước dùng ngon ngọt tự nhiên từ xương kết hợp cùng các loại hải sản",
+                    image: "images/menu-2-3.jpg"
+                },
+                {
+                    title: "Lẩu Thái",
+                    price: "200.000 đ",
+                    desc: "Món ăn biến thể từ món canh chua Tom yum nổi tiếng của Thái Lan",
+                    image: "images/menu-2-4.jpg"
+                }
+            ],
+            thucuong: [
+                {
+                    title: "Bia Tiger",
+                    price: "20.000 đ",
+                    desc: "Bia Tiger hương vị êm đầm sảng khoái, sản phẩm được ưa chuộng nhất tại Việt Nam",
+                    image: "images/menu-3-1.jpg"
+                },
+                {
+                    title: "Bia Heineken",
+                    price: "20.000 đ",
+                    desc: "Heineken, hương vị bia Heineken đồng nhất trên khắp thế giới",
+                    image: "images/menu-3-2.jpg"
+                },
+                {
+                    title: "Strong Bow",
+                    price: "20.000 đ",
+                    desc: "Strongbow là một trong những thương hiệu cider nổi tiếng trên thế giới",
+                    image: "images/menu-3-3.jpg"
+                },
+                {
+                    title: "CocaCola",
+                    price: "20.000 đ",
+                    desc: "Nước tăng lực Coca cola giải khát tức thì, nạp nhanh năng lượng",
+                    image: "images/menu-3-4.jpg"
+                },
+                {
+                    title: "Aquafina",
+                    price: "20.000 đ",
+                    desc: "Aquafina là nước uống tinh khiết được xử lý qua hệ thống thẩm thấu ngược và Ozon",
+                    image: "images/menu-3-5.jpg"
+                }
+            ]
+        };
+
+        // Display images for each category
+        const displayImages = {
+            'haisan': 'images/Hải sản.jpg',
+            'lau': 'images/Lẩu.jpg',
+            'thucuong': 'images/Thức uống.jpg'
+        };
+
+        // Initialize menu
+        function initializeMenu() {
+            // Load initial tab (Hải Sản)
+            loadMenuItems('haisan');
+
+            // Set up tab change event
+            const tabButtons = document.querySelectorAll('[data-bs-toggle="tab"]');
+            tabButtons.forEach(button => {
+                button.addEventListener('shown.bs.tab', function (event) {
+                    const target = event.target.getAttribute('data-bs-target').substring(1);
+                    loadMenuItems(target);
+
+                    // Update display image with animation
+                    const displayImage = document.getElementById('display-image');
+                    displayImage.style.opacity = '0';
+                    displayImage.style.transform = 'scale(0.95)';
+
+                    setTimeout(() => {
+                        displayImage.src = displayImages[target];
+                        displayImage.alt = target === 'haisan' ? 'Hải Sản' :
+                            target === 'lau' ? 'Lẩu' : 'Thức Uống';
+                        displayImage.style.opacity = '1';
+                        displayImage.style.transform = 'scale(1)';
+                    }, 200);
+                });
+            });
+        }
+
+        // Load menu items with animation
+        function loadMenuItems(category) {
+            const tabPane = document.getElementById(category);
+            tabPane.innerHTML = '';
+
+            menuData[category].forEach((item, index) => {
+                const menuItem = document.createElement('div');
+                menuItem.className = 'menu-item';
+                menuItem.innerHTML = `
+                <div class="menu-item-image">
+                    <img src="${item.image}" alt="${item.title}">
+                </div>
+                <div class="menu-item-info">
+                    <div class="menu-item-header">
+                        <h5 class="menu-item-title">${item.title}</h5>
+                        <div class="menu-item-dots"></div>
+                        <div class="menu-item-price">${item.price}</div>
+                    </div>
+                    <p class="menu-item-desc">${item.desc}</p>
+                </div>
+            `;
+
+                // Add staggered animation
+                setTimeout(() => {
+                    tabPane.appendChild(menuItem);
+                    setTimeout(() => {
+                        menuItem.classList.add('show');
+                    }, 50);
+                }, index * 100);
+            });
+        }
+
+        // Initialize the menu
+        initializeMenu();
+    });
+    // Scroll to reservation form
+    document.querySelectorAll('[href="#dat-ban"]').forEach(btn => {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.getElementById('reservation-form1').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Scroll to menu
+    // Simple version
+    document.querySelectorAll('[href="#menu"]').forEach(btn => {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            const menuSection = document.querySelector('.menu-section');
+            if (menuSection) {
+                menuSection.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Show success message for contact forms
+    // Custom Alert Functions
+    function showCustomAlert(message) {
+        const alertOverlay = document.getElementById('alertOverlay');
+        const customAlert = document.getElementById('customAlert');
+        const alertText = customAlert.querySelector('.custom-alert-text');
+
+        alertText.textContent = message;
+        alertOverlay.classList.add('show');
+        customAlert.classList.add('show');
+       
+        // Hide custom alert after 2 seconds
+    setTimeout(hideCustomAlert, 2000);
+        // Hide when clicking overlay
+        alertOverlay.addEventListener('click', hideCustomAlert);
+    }
+
+    function hideCustomAlert() {
+        const alertOverlay = document.getElementById('alertOverlay');
+        const customAlert = document.getElementById('customAlert');
+
+        alertOverlay.classList.remove('show');
+        customAlert.classList.remove('show');
+    }
+    
+
+    // Newsletter form handler
+    document.addEventListener('DOMContentLoaded', function () {
+        // Handle email subscription form
+        const emailSubscriptionForm = document.querySelector('.email-subscription-form');
+        if (emailSubscriptionForm) {
+            emailSubscriptionForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const emailInput = this.querySelector('input[type="email"]');
+                if (emailInput && emailInput.value.trim()) {
+                    showCustomAlert('Đã gửi thành công!');
+                    this.reset();
+                }
+            });
+        }
+
+        // Handle other contact forms if they exist
+        document.querySelectorAll('.contact-form form').forEach(form => {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                showCustomAlert('Đã gửi thành công!');
+                this.reset();
+            });
+        });
+    });
+
+    // Scroll to top button
+    const scrollToTopBtn = document.createElement('button');
+    scrollToTopBtn.innerHTML = '^';
+    scrollToTopBtn.style.position = 'fixed';
+    scrollToTopBtn.style.bottom = '20px';
+    scrollToTopBtn.style.right = '20px';
+    scrollToTopBtn.style.width = '50px';
+    scrollToTopBtn.style.height = '50px';
+    scrollToTopBtn.style.borderRadius = '50%';
+    scrollToTopBtn.style.backgroundColor = 'var(--primary-color)';
+    scrollToTopBtn.style.color = 'white';
+    scrollToTopBtn.style.border = 'none';
+    scrollToTopBtn.style.cursor = 'pointer';
+    scrollToTopBtn.style.fontSize = '20px';
+    scrollToTopBtn.style.display = 'none';
+    scrollToTopBtn.style.zIndex = '999';
+    scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    document.body.appendChild(scrollToTopBtn);
+
+    window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+            scrollToTopBtn.style.display = 'block';
+        } else {
+            scrollToTopBtn.style.display = 'none';
+        }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuToggle = document.createElement('button');
+    mobileMenuToggle.innerHTML = '≡';
+    mobileMenuToggle.style.position = 'fixed';
+    mobileMenuToggle.style.top = '15px';
+    mobileMenuToggle.style.right = '15px';
+    mobileMenuToggle.style.width = '50px';
+    mobileMenuToggle.style.height = '50px';
+    mobileMenuToggle.style.borderRadius = '50%';
+    mobileMenuToggle.style.backgroundColor = 'var(--primary-color)';
+    mobileMenuToggle.style.color = 'white';
+    mobileMenuToggle.style.border = 'none';
+    mobileMenuToggle.style.cursor = 'pointer';
+    mobileMenuToggle.style.fontSize = '24px';
+    mobileMenuToggle.style.zIndex = '1001';
+    mobileMenuToggle.style.display = 'none';
+
+    const navbar = document.querySelector('.navbar');
+    mobileMenuToggle.addEventListener('click', () => {
+        navbar.classList.toggle('mobile-visible');
+    });
+    document.body.appendChild(mobileMenuToggle);
+
+    // Check screen size and show/hide mobile menu button
+    function checkScreenSize() {
+        if (window.innerWidth <= 768) {
+            mobileMenuToggle.style.display = 'block';
+            navbar.classList.remove('mobile-visible');
+        } else {
+            mobileMenuToggle.style.display = 'none';
+            navbar.classList.add('mobile-visible');
+        }
+    }
+
+    window.addEventListener('resize', checkScreenSize);
+    checkScreenSize();
+   
+   
+
+    // Hàm hiển thị lỗi
+    function showError(elementId, message) {
+        const errorElement = document.getElementById(elementId);
+        errorElement.textContent = message;
+        errorElement.classList.add('show');
+    }
+
+    // Hàm ẩn tất cả lỗi
+    function hideAllErrors() {
+        const errorElements = document.querySelectorAll('.error-message');
+        errorElements.forEach(element => {
+            element.classList.remove('show');
+        });
+    }
+
+    // Form Validation 
+    // Gắn event cho form validation
+    const reservationForm = document.getElementById('reservationForm');
+    if (reservationForm) {
+        reservationForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            validateForm();
+        });
+
+        // Thêm real-time validation cho từng input
+        setupRealTimeValidation();
+    }
+
+
+    // Setup real-time validation
+    function setupRealTimeValidation() {
+        const fullNameInput = document.getElementById('fullName');
+        const emailInput = document.getElementById('email');
+        const phoneInput = document.getElementById('phone');
+        const dateInput = document.getElementById('date');
+        const timeInput = document.getElementById('time');
+        const guestsInput = document.getElementById('guests');
+
+        // Validate tên real-time
+        if (fullNameInput) {
+            fullNameInput.addEventListener('input', function () {
+                const value = this.value.trim();
+                if (value && !/^[a-zA-ZÀ-ỹ\s]+$/.test(value)) {
+                    showError('fullNameError', 'Tên không được chứa số hoặc ký tự đặc biệt');
+                } else {
+                    hideError('fullNameError');
+                }
+            });
+
+            fullNameInput.addEventListener('blur', function () {
+                const value = this.value.trim();
+                if (!value) {
+                    showError('fullNameError', 'Vui lòng nhập họ tên');
+                }
+            });
+        }
+
+        // Validate email real-time
+        if (emailInput) {
+            emailInput.addEventListener('input', function () {
+                const value = this.value.trim();
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (value && !emailPattern.test(value)) {
+                    showError('emailError', 'Vui lòng nhập email hợp lệ');
+                } else if (value) {
+                    hideError('emailError');
+                }
+            });
+
+            emailInput.addEventListener('blur', function () {
+                const value = this.value.trim();
+                if (!value) {
+                    showError('emailError', 'Vui lòng nhập email');
+                }
+            });
+        }
+
+        // Validate phone real-time với input restriction
+        if (phoneInput) {
+            phoneInput.addEventListener('input', function () {
+                // Chỉ cho phép nhập số
+                this.value = this.value.replace(/[^0-9]/g, '');
+
+                const value = this.value;
+                if (value && (value.length < 10 || value.length > 11)) {
+                    showError('phoneError', 'Số điện thoại phải có 10-11 chữ số');
+                } else if (value) {
+                    hideError('phoneError');
+                }
+            });
+
+            phoneInput.addEventListener('blur', function () {
+                const value = this.value;
+                if (!value) {
+                    showError('phoneError', 'Vui lòng nhập số điện thoại');
+                }
+            });
+
+            // Ngăn nhập ký tự không phải số
+            phoneInput.addEventListener('keypress', function (e) {
+                if (!/[0-9]/.test(e.key) && !['Backspace', 'Delete', 'Tab', 'Escape', 'Enter'].includes(e.key)) {
+                    e.preventDefault();
+                }
+            });
+        }
+
+        // Validate date real-time
+        if (dateInput) {
+            dateInput.addEventListener('change', function () {
+                const selectedDate = new Date(this.value);
+                const currentDate = new Date();
+                currentDate.setHours(0, 0, 0, 0);
+
+                if (this.value && selectedDate < currentDate) {
+                    showError('dateError', 'Vui lòng chọn ngày trong tương lai');
+                } else if (this.value) {
+                    hideError('dateError');
+                }
+            });
+
+            dateInput.addEventListener('blur', function () {
+                if (!this.value) {
+                    showError('dateError', 'Vui lòng chọn ngày');
+                }
+            });
+        }
+
+        // Validate time
+        if (timeInput) {
+            timeInput.addEventListener('change', function () {
+                if (this.value) {
+                    hideError('timeError');
+                }
+            });
+
+            timeInput.addEventListener('blur', function () {
+                if (!this.value) {
+                    showError('timeError', 'Vui lòng chọn thời gian');
+                }
+            });
+        }
+
+        // Validate guests
+        if (guestsInput) {
+            guestsInput.addEventListener('change', function () {
+                if (this.value) {
+                    hideError('guestsError');
+                }
+            });
+
+            guestsInput.addEventListener('blur', function () {
+                if (!this.value) {
+                    showError('guestsError', 'Vui lòng chọn số lượng khách');
+                }
+            });
+        }
+    }
+
+    // Hàm hiển thị lỗi
+    function showError(elementId, message) {
+        const errorElement = document.getElementById(elementId);
+        if (errorElement) {
+            errorElement.textContent = message;
+            errorElement.classList.add('show');
+            errorElement.style.display = 'block';
+            errorElement.style.opacity = '1';
+        }
+    }
+
+    // Hàm ẩn lỗi cụ thể
+    function hideError(elementId) {
+        const errorElement = document.getElementById(elementId);
+        if (errorElement) {
+            errorElement.classList.remove('show');
+            errorElement.style.display = 'none';
+            errorElement.style.opacity = '0';
+        }
+    }
+
+    // Hàm ẩn tất cả lỗi
+    function hideAllErrors() {
+        const errorElements = document.querySelectorAll('.error-message');
+        errorElements.forEach(element => {
+            element.classList.remove('show');
+            element.style.display = 'none';
+            element.style.opacity = '0';
+        });
+    }
+
+    // Form Validation - Kiểm tra tổng thể khi submit
+    function validateForm() {
+        // Lấy các element theo đúng ID trong HTML
+        const fullName = document.getElementById('fullName')?.value.trim() || '';
+        const email = document.getElementById('email')?.value.trim() || '';
+        const phone = document.getElementById('phone')?.value.trim() || '';
+        const date = document.getElementById('date')?.value || '';
+        const time = document.getElementById('time')?.value || '';
+        const guests = document.getElementById('guests')?.value || '';
+
+        let isValid = true;
+
+        // Validate tên
+        if (!fullName) {
+            showError('fullNameError', 'Vui lòng nhập họ tên');
+            isValid = false;
+        } else {
+            const namePattern = /^[a-zA-ZÀ-ỹ\s]+$/;
+            if (!namePattern.test(fullName)) {
+                showError('fullNameError', 'Tên không được chứa số hoặc ký tự đặc biệt');
+                isValid = false;
+            } else {
+                hideError('fullNameError');
+            }
+        }
+
+        // Validate email
+        if (!email) {
+            showError('emailError', 'Vui lòng nhập email');
+            isValid = false;
+        } else {
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                showError('emailError', 'Vui lòng nhập email hợp lệ');
+                isValid = false;
+            } else {
+                hideError('emailError');
+            }
+        }
+
+        // Validate số điện thoại
+        if (!phone) {
+            showError('phoneError', 'Vui lòng nhập số điện thoại');
+            isValid = false;
+        } else {
+            const phonePattern = /^[0-9]{10,11}$/;
+            if (!phonePattern.test(phone)) {
+                showError('phoneError', 'Vui lòng nhập số điện thoại hợp lệ (10-11 số)');
+                isValid = false;
+            } else {
+                hideError('phoneError');
+            }
+        }
+
+        // Validate ngày
+        if (!date) {
+            showError('dateError', 'Vui lòng chọn ngày');
+            isValid = false;
+        } else {
+            const selectedDate = new Date(date);
+            const currentDate = new Date();
+            currentDate.setHours(0, 0, 0, 0);
+
+            if (selectedDate < currentDate) {
+                showError('dateError', 'Vui lòng chọn ngày trong tương lai');
+                isValid = false;
+            } else {
+                hideError('dateError');
+            }
+        }
+
+        // Validate thời gian
+        if (!time) {
+            showError('timeError', 'Vui lòng chọn thời gian');
+            isValid = false;
+        } else {
+            hideError('timeError');
+        }
+
+        // Validate số người
+        if (!guests) {
+            showError('guestsError', 'Vui lòng chọn số lượng khách');
+            isValid = false;
+        } else {
+            hideError('guestsError');
+        }
+
+        // Nếu form hợp lệ, hiển thị custom alert
+        if (isValid) {
+            showCustomAlert('Đặt bàn thành công!');
+        }
+
+        return false;
+    }
+
+    // Set ngày tối thiểu là hôm nay
+    document.addEventListener('DOMContentLoaded', function () {
+        const dateInput = document.getElementById('date');
+        if (dateInput) {
+            dateInput.min = new Date().toISOString().split('T')[0];
+        }
+    });
+  
+</script>
+</body>
+
+</html>
